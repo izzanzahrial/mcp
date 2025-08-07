@@ -31,6 +31,10 @@
     npx @modelcontextprotocol/inspector uv run server.py
     ```
 
+<a href="https://glama.ai/mcp/servers/@izzanzahrial/mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@izzanzahrial/mcp/badge" alt="Server MCP server" />
+</a>
+
 # MCP Client
 1. Install required packages
     ```bash
